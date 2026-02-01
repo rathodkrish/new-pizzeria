@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+   margin:0;
+  padding:0;
+  overflow-x:hidden;
+  width:100%;
+  background:#fff3e0; /* your page background */
+}
+
+.top-text{
+  background:linear-gradient(90deg,#ff9800,#ff5722);
+  color:white;
+  text-align:center;
+  padding:2px 0;
+  font-size:12px;
+  letter-spacing:1px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+header{
+  background-color:rgb(0, 102, 48);
+  box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    position: sticky;   /* ya fixed */
+  top: 0;
+  z-index: 9999;
+}
+
+nav{
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:8px 20px;
+}
+
+.logo img{
+  border-radius:50%;
+  background:white;
+  padding:5px;
+}
+
+ul{
+  display:flex;
+  
+  align-items:center;
+  gap:30px;
+}
+
+li{
+  list-style:none;
+  
+  color:white;
+  font-size:14px;
+  font-weight:600;
+box-sizing:border-box;
+  cursor:pointer;
+  transition:0.3s;
+ font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ; 
+}
+
+
+li:hover{ color:#ffcc80; }
+
+button{
+  background:transparent;
+  border:2px solid #ff9800;
+  color:#ff9800;
+  padding:6px 16px;
+  border-radius:20px;
+  cursor:pointer;
+  font-weight:600;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#ff9800;
+  color:black;
+}
+
+.fa-user-circle{
+  font-size:26px;
+  color:white;
+}
+
+/* HERO SECTION */
+@media(max-width:768px){
+  .hero{
+    flex-direction:column-reverse;
+    text-align:center;
+  }
+  .hero-text,.hero-img{ width:100%; }
+  .hero-text h1{ font-size:32px; }
+}
+
+.hero{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  max-width:1200px;
+  margin:60px auto;
+  padding:20px;
+}
+
+.hero-text{
+  width:50%;
+}
+
+.hero-text h1{
+  font-size:42px;
+  color:#d84315;
+}
+
+.hero-text p{
+  margin:15px 0;
+  font-size:18px;
+  color:#444;
+}
+
+.hero-text .order-btn{
+  background:#d84315;
+  color:white;
+  border:none;
+  padding:12px 26px;
+  font-size:16px;
+}
+
+.hero-img{
+  width:45%;
+}
+
+.hero-img img{
+  width:100%;
+  
+}
+
+/* MENU SECTION */
+.menu{
+  background:#fff;
+  padding:60px 20px;
+}
+
+.menu h2{
+  text-align:center;
+  font-size:32px;
+  color:#1b5e20;
+  margin-bottom:40px;
+}
+
+.menu-box{
+  max-width:1200px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.card{
+  transition:transform 0.3s, box-shadow 0.3s;
+
+  background:#fff3e0;
+  border-radius:20px;
+  padding:20px;
+  text-align:center;
+  box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+.card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 10px 25px rgba(0,0,0,0.25);
+
+}
+
+.card img{
+  width:100%;
+  border-radius:15px;
+}
+
+.card h3{
+  margin:15px 0 5px;
+  color:#d84315;
+}
+
+.card p{ color:#555; }
+
+.card span{
+  display:block;
+  margin:10px 0;
+  font-weight:bold;
+}
+
+/* FOOTER */
+.footer{
+  background:rgb(1, 88, 46);
+  color:white;
+  padding:50px 0;
+  width:100%;
+  display:block;
+  overflow-x:hidden; 
+  margin-top:40px;
+}
+footer, .footer-bottom{
+  margin-bottom:0;
+}
+
+
+.footer-container{
+ max-width:1200px;
+  margin:0 auto;
+  padding:0 20px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:30px;
+   
+}
+
+.footer-box h3,
+.footer-box h4{
+  color:#ffcc80;
+  margin-bottom:15px;
+}
+
+.footer-box p{
+  font-size:14px;
+  line-height:1.6;
+  color:#e0e0e0;
+}
+
+.footer-box ul{
+  display:block;
+}
+
+.footer-box ul li{
+  list-style:none;
+  margin-bottom:10px;
+  font-size:14px;
+  cursor:pointer;
+  color:#e0e0e0;
+}
+
+.footer-box ul li:hover{
+  color:#ffcc80;
+}
+
+.social-icons i{
+  font-size:18px;
+  margin-right:12px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.social-icons i:hover{
+  color:#ffcc80;
+}
+
+.footer-bottom{
+  width:100%;
+  background:white;
+  color:black;
+  text-align:center;
+  padding:15px 0;
+  font-size:13px;
+  border-top:1px solid #ddd;
+   width:100%;
+  
+  text-align:center;
+ 
+ 
+}
+
+.app-buttons{
+  margin-top:15px;
+  gap:12px;
+  flex-wrap:wrap;
+  text-align: center;
+}
+
+.app-buttons img{
+  height:42px;
+  cursor:pointer;
+  transition:transform 0.3s;
+  
+}
+
+.app-buttons img:hover{
+  transform:scale(1.05);
+}
+
+/* Mobile center */
+@media(max-width:768px){
+  .app-buttons{
+    justify-content:center;
+  }
+}
+
+
+/* BLUR BACKGROUND */
+body.modal-open{
+  overflow:hidden;
+}
+
+body.modal-open > *:not(.login-modal){
+  filter:blur(3px);
+}
+
+/* MODAL BACKGROUND */
+.login-modal{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.5);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  z-index:9999;
+}
+
+
+
+
+  .careers{
+  padding:60px 20px;
+  background:#fff;
+  text-align:center;
+}
+
+.careers h2{
+  font-size:32px;
+  color:#0a6b3d;
+}
+
+.career-sub{
+  margin:10px 0 40px;
+  color:#555;
+}
+
+.career-cards{
+  max-width:1100px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:25px;
+}
+
+.career-card{
+  background:#f9f9f9;
+  padding:25px;
+  border-radius:15px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.career-card:hover{
+  transform:translateY(-6px);
+}
+
+.career-card h3{
+  color:#d84315;
+  margin-bottom:10px;
+}
+
+.career-card p{
+  font-size:14px;
+  color:#555;
+}
+
+.career-card button{
+  margin-top:15px;
+  padding:8px 20px;
+  border:none;
+  border-radius:20px;
+  background:#0a6b3d;
+  color:#fff;
+  cursor:pointer;
+}
+.career-card button:hover{
+  background:#f5c0c0;
+  color: #0a6b3d;;
+}
+</style>
+</head>
+<body>
+  
+<div class="top-text"><i class="fa fa-refresh fa-spin"></i> JUST EAT & ENJOY HOT PIZZA</div>
+
+<header>
+<nav>
+  <div class="logo">
+    <img src="logo.jpeg" height="55" width="55">
+  </div>
+
+  <!-- CENTER MENU -->
+  <ul >
+    <a href="index.html"><li>Home</li></a>
+    <li>Franchise Enquiry</li>
+    <a href="Jobs.html"><li>Jobs & Careers</li></a>
+    <li>Contact Us</li>
+  </ul>
+
+  <!-- RIGHT MENU -->
+  <ul >
+    <li>
+      <button><i class="fa fa-map-marker"></i> LOCATION</button>
+    </li>
+    <li>
+      <i class="fa fa-user-circle" onclick="openLogin()"></i>
+
+    </li>
+  </ul>
+</nav>
+
+</header>
+  <section class="careers">
+  <h2>Jobs & Careers</h2>
+  <p class="career-sub">Join our team and grow with Pizzeria 🍕</p>
+
+  <div class="career-cards">
+
+    <div class="career-card">
+      <h3>Store Manager</h3>
+      <p>Experience: 2–5 Years</p>
+      <p>Location: Ahmedabad</p>
+      <button>Apply Now</button>
+    </div>
+
+    <div class="career-card">
+      <h3>Pizza Chef</h3>
+      <p>Experience: 1–3 Years</p>
+      <p>Location: Surat</p>
+      <button>Apply Now</button>
+    </div>
+
+    <div class="career-card">
+      <h3>Delivery Executive</h3>
+      <p>Experience: Fresher</p>
+      <p>Location: Rajkot</p>
+      <button>Apply Now</button>
+    </div>
+
+    <div class="career-card">
+      <h3>Customer Support</h3>
+      <p>Experience: 0–2 Years</p>
+      <p>Location: Work From Office</p>
+      <button>Apply Now</button>
+    </div>
+
+  </div>
+</section>
+
+
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- ABOUT -->
+    <div class="footer-box">
+      <h3>Pizzeria</h3>
+      <p>
+        Serving delicious, hot & fresh pizzas made with love.
+        Experience authentic taste and fast delivery.
+      </p>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-box">
+      <h4 >Quick Links</h4>
+      <ul>
+        <li>Home</li>
+        <li>Menu</li>
+        <li>Franchise</li>
+        <li>Careers</li>
+        <li>Contact Us</li>
+      </ul>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-box">
+      <h4>Contact Us</h4>
+      <p><i class="fa fa-map-marker"></i> Ahmedabad, India</p>
+      <p><i class="fa fa-phone"></i> +91 98765 43210</p>
+      <p><i class="fa fa-envelope"></i> support@pizzeria.com</p>
+    </div>
+
+    <!-- SOCIAL -->
+    <div class="footer-box">
+      <h4>Follow Us</h4>
+      <div class="social-icons">
+        <i class="fa fa-facebook"></i>
+        <i class="fa fa-instagram"></i>
+        <i class="fa fa-twitter"></i>
+        <i class="fa fa-youtube"></i>
+      </div>
+    </div>
+
+  </div>
+<div class="app-buttons">
+  <a href="#" target="_blank">
+    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store">
+  </a>
+  <a href="#" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play">
+  </a>
+</div>
+   <pre style="margin-top: 50px; font-size: smaller;">
+    Order a delicious pizza on the go, anywhere, anytime. Pizza Hut is happy to assist you with your home delivery. Every time you order, you get a hot and fresh pizza delivered at your doorstep in less than        
+                                                                                                                                        thirty minutes. *T&C Apply.
+                                                                                                                                  Hurry up and place your order now!
+   </pre>
+</footer>
+</body>
+</html>

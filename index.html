@@ -1,0 +1,447 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pizzeria - The Pizza Website</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<div class="top-text"><i class="fa fa-refresh fa-spin"></i> JUST EAT & ENJOY HOT PIZZA</div>
+
+<header>
+<nav>
+  <div class="logo">
+    <img src="logo.jpeg" height="55" width="55">
+  </div>
+
+  <!-- CENTER MENU -->
+  <ul >
+    <a href="index.html"><li>Home</li></a>
+    <li>Franchise Enquiry</li>
+    <a href="Jobs.html"><li>Jobs & Careers</li></a>
+    <li>Contact Us</li>
+  </ul>
+
+  <!-- RIGHT MENU -->
+  <ul >
+    <li>
+      <button><i class="fa fa-map-marker"></i> LOCATION</button>
+    </li>
+    <li>
+      <i class="fa fa-user-circle" onclick="openLogin()"></i>
+
+    </li>
+  </ul>
+</nav>
+
+</header>
+
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Delicious Pizza Delivered Hot & Fresh</h1>
+    <p>Experience the taste of authentic Italian pizza made with fresh ingredients and love.</p>
+    <button class="order-btn">Order Now</button>
+  </div>
+  <div class="hero-img">
+    <img src="logo.png">
+  </div>
+</section>
+
+<section class="menu">
+<h2>Our Popular Pizzas</h2>
+<div class="menu-box">
+  <div class="card">
+    <img src="pizza1.jpg">
+    <h3>Margherita</h3>
+    <p>Classic cheese & tomato</p>
+    <span>₹199</span>
+  </div>
+  <div class="card">
+    <img src="pizza2.jpg">
+    <h3>Farmhouse</h3>
+    <p>Loaded with veggies</p>
+    <span>₹299</span>
+  </div>
+  <div class="card">
+    <img src="pizza3.jpeg">
+    <h3>Pepperoni</h3>
+    <p>Spicy & cheesy</p>
+    <span>₹349</span>
+  </div>
+</div>
+</section>
+
+<section class="offer-section">
+  <h2>TOP OFFERS</h2>
+
+  <div class="offer-slider">
+    <div class="offer-track">
+
+      <div class="offer-card">
+        <h3>pizzeria</h3>
+        <p>Use Code <b>FREEQUESADILLAS</b></p>
+        <span class="tag">FREE</span>
+      </div>
+
+      
+
+      <div class="offer-card">
+        <h3>200% OFF</h3>
+        <p>Use Code <b>LPNEW50</b></p>
+        <span class="tag">200%</span>
+      </div>
+
+      <div class="offer-card">
+        <h3>100% OFF</h3>
+        <p>Use Code <b>FREESGB</b></p>
+        <span class="tag">100%</span>
+      </div>
+
+      <div class="offer-card">
+        <h3>75% OFF</h3>
+        <p>Use Code <b>LGNEW70</b></p>
+        <span class="tag">75%</span>
+      </div>
+
+       <div class="offer-card">
+        <h3>50% OFF</h3>
+        <p>Use Code <b>NEW50</b></p>
+        <span class="tag">50%</span>
+      </div>
+
+       <div class="offer-card">
+        <h3>35% OFF</h3>
+        <p>Use Code <b>GNW35</b></p>
+        <span class="tag">35%</span>
+      </div>
+
+      <div class="offer-card">
+        <h3>Free delivery</h3>
+        <p>Use Code <b>LPTEW90</b></p>
+        <span class="tag">FREE</span>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="dots">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+</section>
+
+<!-- ORDER SECTION -->
+<section class="menu" id="order">
+  <h2>Order Your Pizza</h2>
+  <div class="menu-box">
+    <div class="card">
+      <h3>Quick Order</h3>
+      <p>Name</p>
+      <input type="text" placeholder="Your Name" style="width:90%;padding:8px;">
+      <p style="margin-top:10px;">Pizza Type</p>
+      <select style="width:90%;padding:8px;">
+        <option>Margherita</option>
+        <option>Farmhouse</option>
+        <option>Pepperoni</option>
+      </select>
+      <br><br>
+      <button class="order-btn">Place Order</button>
+    </div>
+  </div>
+</section>
+
+
+<!-- LOCATION POPUP -->
+<div class="location-overlay" id="locationPopup">
+  <div class="location-modal">
+    <span class="close-location" onclick="closeLocation()">×</span>
+
+    <h2>Select Location</h2>
+    <p>Select an option to get started</p>
+
+    <div class="select-row">
+      <select>
+        <option>Select City</option>
+        <option>Ahmedabad</option>
+        <option>Surat</option>
+        <option>Vadodara</option>
+      </select>
+
+      <select>
+        <option>Select Locality</option>
+        <option>Area 1</option>
+        <option>Area 2</option>
+      </select>
+    </div>
+
+    <div class="or-text">OR</div>
+
+    <button class="location-btn">
+   <i class="fa fa-map-marker"></i>
+ Use Current Location
+    </button>
+  </div>
+</div>
+
+
+<section class="download-app">
+  <div class="download-title">
+    <span></span>
+    <h2>DOWNLOAD THE APP</h2>
+    <span></span>
+  </div>
+
+  <div class="store-buttons">
+    <a href="https://play.google.com/store" target="_blank">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play">
+    </a>
+
+    <a href="https://apps.apple.com" target="_blank">
+      <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store">
+    </a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- ABOUT -->
+    <div class="footer-box">
+      <h3>Pizzeria</h3>
+      <p>
+        Serving delicious, hot & fresh pizzas made with love.
+        Experience authentic taste and fast delivery.
+      </p>
+    </div>
+
+    
+
+    <!-- QUICK LINKS -->
+    <div class="footer-box">
+      <h4 >Quick Links</h4>
+      <ul>
+        <li>Home</li>
+        <li>Menu</li>
+        <li>Franchise</li>
+        <li>Careers</li>
+        <li>Contact Us</li>
+      </ul>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-box">
+      <h4>Contact Us</h4>
+      <p><i class="fa fa-map-marker"></i> Ahmedabad, India</p>
+      <p><i class="fa fa-phone"></i> +91 98765 43210</p>
+      <p><i class="fa fa-envelope"></i> support@pizzeria.com</p>
+    </div>
+
+    <!-- SOCIAL -->
+    <div class="footer-box">
+      <h4>Follow Us</h4>
+      <div class="social-icons">
+        <i class="fa fa-facebook"></i>
+        <i class="fa fa-instagram"></i>
+        <i class="fa fa-twitter"></i>
+        <i class="fa fa-youtube"></i>
+      </div>
+    </div>
+
+  </div>
+<div class="app-buttons">
+  <a href="#" target="_blank">
+    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store">
+  </a>
+  <a href="#" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play">
+  </a>
+</div>
+ 
+</footer>
+
+  <div class="footer-bottom">
+    © 2025 Pizzeria. Copyright All Rights Reserved.
+  </div>
+
+<script>
+// 1️⃣ Order Confirmation
+const orderBtn = document.querySelectorAll('.order-btn');
+orderBtn.forEach(btn => {
+  btn.addEventListener('click', () => {
+    alert('Your order has been placed successfully!');
+  });
+});
+
+// 2️⃣ Simple Cart System
+let cartCount = 0;
+const menuCards = document.querySelectorAll('.card h3');
+menuCards.forEach(item => {
+  item.addEventListener('click', () => {
+    cartCount++;
+    document.querySelector('.fa-user-circle').title = `Cart Items: ${cartCount}`;
+  });
+});
+
+// 3️⃣ Smooth Scroll
+const menuLink = document.querySelector('li');
+menuLink.addEventListener('click', () => {
+  document.querySelector('.menu').scrollIntoView({ behavior: 'smooth' });
+});
+
+// 4️⃣ Sticky Navbar
+window.addEventListener('scroll', () => {
+  const header = document.querySelector('header');
+  header.style.position = 'sticky';
+  header.style.top = '0';
+});
+</script>
+
+<!-- LOGIN MODAL -->
+<div id="loginModal" class="login-modal">
+  <div class="login-box">
+
+    <span class="close-btn" onclick="closeLogin()">×</span>
+
+    <h2>Login</h2>
+    <p>Enter mobile number to continue</p>
+
+    <input type="text" id="mobile" placeholder="Enter Mobile Number">
+    <button class="login-btn" onclick="sendOTP()">Send OTP</button>
+
+    <div class="otp-box" id="otpBox">
+      <input type="text" id="otp" placeholder="Enter OTP">
+      <button class="login-btn" onclick="verifyOTP()">Verify OTP</button>
+    </div>
+
+  </div>
+</div>
+
+</div>
+<script>
+function openLogin(){
+  document.getElementById("loginModal").style.display="flex";
+  document.body.classList.add("modal-open");
+}
+
+function closeLogin(){
+  document.getElementById("loginModal").style.display="none";
+  document.body.classList.remove("modal-open");
+}
+</script>
+
+
+
+<script>
+function openLogin(){
+  document.getElementById("loginModal").style.display="flex";
+  document.body.classList.add("modal-open");
+}
+
+function closeLogin(){
+  document.getElementById("loginModal").style.display="none";
+  document.body.classList.remove("modal-open");
+}
+
+function sendOTP(){
+  let mobile=document.getElementById("mobile").value;
+
+  fetch("send_otp.php",{
+    method:"POST",
+    headers:{'Content-Type':'application/x-www-form-urlencoded'},
+    body:"mobile="+mobile,
+    
+  })
+  .then(res=>res.text())
+  .then(data=>{
+    alert('OTP Sent successfully!');
+    document.getElementById("otpBox").style.display="block";
+  });
+}
+
+function verifyOTP(){
+  let otp=document.getElementById("otp").value;
+
+  fetch("verify_otp.php",{
+    method:"POST",
+    headers:{'Content-Type':'application/x-www-form-urlencoded'},
+    body:"otp="+otp
+  })
+  .then(res=>res.text())
+  .then(data=>{
+    alert(data);
+    if(data.includes("Success")){
+      closeLogin();
+    }
+  });
+}
+</script>
+
+
+<script>
+const track = document.querySelector(".offer-track");
+const dots = document.querySelectorAll(".dot");
+const cards = document.querySelectorAll(".offer-card");
+
+let index = 0;
+let timer;
+
+// card width + margin (dynamic)
+function stepSize(){
+  const card = cards[0];
+  const style = getComputedStyle(card);
+  const mr = parseFloat(style.marginRight) || 0;
+  const ml = parseFloat(style.marginLeft) || 0;
+  return card.offsetWidth + ml + mr;
+}
+
+function goTo(i){
+  index = i;
+  track.style.transform = `translateX(-${index * stepSize()}px)`;
+  dots.forEach(d => d.classList.remove("active"));
+  dots[index].classList.add("active");
+}
+
+function startAuto(){
+  clearInterval(timer);
+  timer = setInterval(() => {
+    goTo((index + 1) % dots.length);
+  }, 3000);
+}
+
+// ✅ Manual dot click
+dots.forEach((dot, i) => {
+  dot.style.cursor = "pointer";
+  dot.addEventListener("click", () => {
+    goTo(i);
+    startAuto(); // reset timer after manual click
+  });
+});
+
+window.addEventListener("resize", () => goTo(index));
+
+goTo(0);
+startAuto();
+</script>
+
+<script>
+window.onload = function(){
+  document.getElementById("locationPopup").style.display = "flex";
+}
+
+function closeLocation(){
+  document.getElementById("locationPopup").style.display = "none";
+}
+</script>
+
+
+</body>
+</html>
+
